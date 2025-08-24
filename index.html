@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explicação</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Cascata, Especificidade e Combinadores</h1>
+    <nav>
+      <ul>
+        <li><a href="#cascata">Regra da Cascata</a></li>
+        <li><a href="#especificidade">Especificidade</a></li>
+        <li><a href="#seletores">Combinação de Seletores</a></li>
+        <li><a href="#pseudo">Pseudo-classes</a></li>
+        <li><a href="#display">Display</a></li>
+        <li><a href="#margin">Margin / Padding / Border</a></li>
+        <li><a href="#boxsizing">Box-sizing</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Regra da Cascata</h2>
+    <p>Quando mais de uma regra se aplica a um elemento, o navegador segue uma ordem de prioridade: origem do estilo, importância (!important), especificidade e ordem de declaração.</p>
+  </section>
+
+  <section id="especificidade">
+    <h2>Especificidade</h2>
+    <ul>
+      <li>Inline styles → maior peso (ex: style="")</li>
+      <li>IDs → peso alto</li>
+      <li>Classes, atributos e pseudo-classes → peso médio</li>
+      <li>Elementos e pseudo-elementos → peso baixo</li>
+    </ul>
+  </section>
+
+  <section id="seletores">
+    <h2>Combinação de Seletores</h2>
+    <ul>
+      <li>Descendente (A B) → pega elementos dentro de outro</li>
+      <li>Filho direto (A > B) → pega apenas filhos imediatos</li>
+      <li>Irmão adjacente (A + B) → pega o próximo elemento</li>
+      <li>Irmão geral (A ~ B) → pega todos os irmãos seguintes</li>
+    </ul>
+  </section>
+
+  <section id="pseudo">
+    <h2>Pseudo-classes</h2>
+    <p>Usadas para selecionar elementos em estados específicos, como <code>:hover</code>, <code>:first-child</code>, <code>:nth-child()</code>, etc.</p>
+  </section>
+
+  <section id="display">
+    <h2>Display</h2>
+    <ul>
+      <li><code>block</code> → ocupa a linha toda</li>
+      <li><code>inline</code> → ocupa só o conteúdo</li>
+      <li><code>inline-block</code> → mistura dos dois</li>
+      <li><code>flex</code> → layout flexível</li>
+      <li><code>grid</code> → layout em grade</li>
+    </ul>
+  </section>
+
+  <section id="margin">
+    <h2>Margin / Padding / Border</h2>
+    <ul>
+      <li><strong>Margin</strong> → espaço externo</li>
+      <li><strong>Padding</strong> → espaço interno</li>
+      <li><strong>Border</strong> → linha ao redor do elemento</li>
+    </ul>
+  </section>
+
+  <section id="boxsizing">
+    <h2>Box-sizing</h2>
+    <p>Define como o navegador calcula altura e largura de um elemento:</p>
+    <ul>
+      <li><code>content-box</code> (padrão) → largura = conteúdo</li>
+      <li><code>border-box</code> → largura inclui padding e border</li>
+    </ul>
+  </section> 
+
+  <section id="especificidade">
+  <h2>Especificidade</h2>
+
+  <div class="caixa">
+    <ul>
+      <li>Inline styles → maior peso (ex: style="")</li>
+      <li>IDs → peso alto</li>
+      <li>Classes, atributos e pseudo-classes → peso médio</li>
+      <li>Elementos e pseudo-elementos → peso baixo</li>
+    </ul>
+  </div>
+</section>
+
+  </main>
+
+  <footer>
+    <p>Cascata, Especificidade e Combinadores</p>
+  </footer>
+</body>
+</html>
